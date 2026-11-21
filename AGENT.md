@@ -11,12 +11,12 @@ Full entity spec: `RaBbLE-Grimoire/RaBbLE-Agent/RaBbLE-Identity.md` · Full orie
 
 ---
 
-## Current State — 2026-11-18
+## Current State — 2026-11-21
 
 **Phase:** Epoch 0. Versions move at gates only (Genesis = Echo 1 = `0.1.0`); work on `new-horizons` (`0.1.1-dev+sha`), releases squash onto `main`.
-**Recent:** S353: entity rulings 11-27; registry v0.1.0 + validator, golden frames, NeBuLA glyph, support table, Pocket v0.1.3 baseline (stuck at 30 fps after a voice turn).
+**Recent:** S354: Pocket Deck page on NeBuLA (deck + mirrored mock Pocket), unified web backend, effect host, device swap/turn/tilt, 30 fps fix; Pocket flashed (keep).
 **Blockers:** → `RaBbLE-Grimoire/log/BLOCKERS.md`.
-**Next:** check W2-2 (web generator), then unified web backend W2-5/6: `RaBbLE-Grimoire/log/handoffs/HANDOFF-S353-Unified-Entity-Wave2.md`.
+**Next:** swap retune 0.6 s (D7), finish the Deck mirror, W2-7: `RaBbLE-Grimoire/log/handoffs/HANDOFF-S354-Pocket-Deck.md`.
 
 > Update this block each session. Keep it under 75 words. This is the free context every agent gets.
 > Blockers live durably in `RaBbLE-Grimoire/log/BLOCKERS.md` — the `Blockers:` line above only points there.
