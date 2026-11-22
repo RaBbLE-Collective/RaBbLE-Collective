@@ -13,10 +13,10 @@ Full entity spec: `RaBbLE-Grimoire/RaBbLE-Agent/RaBbLE-Identity.md` · Full orie
 
 ## Current State — 2026-11-22
 
-**Phase:** Epoch 0. Versions move at gates only (Genesis = Echo 1 = `0.1.0`); work on `new-horizons` (`0.1.1-dev+sha`), releases squash onto `main`.
-**Recent:** S355: Deck mirror done, swap 0.6 s (arc 30) flashed, mock Pocket matches the device look (Parity diff 24 to 14), DPR/`t` render bugs fixed.
+**Phase:** Epoch 0. Versions move at gates only (Genesis = Echo 1 = `0.1.0`); work on `new-horizons`, releases squash onto `main`. Pocket firmware is 0.1.4.
+**Recent:** S356: Deck shell, six flasher screens, Orbit mirror (parity 4.3 to 4.5), Settings Orbit regrouped and flashed, NeBuLA and Aether identity audits and passes, Aether hard-edge default on dev.
 **Blockers:** → `RaBbLE-Grimoire/log/BLOCKERS.md`.
-**Next:** Mark runs Parity; mesh/eye match, lag profile, W2-7: `RaBbLE-Grimoire/log/handoffs/HANDOFF-S355-Pocket-Parity.md`.
+**Next:** Mark picks the glyph set and held Settings items: `RaBbLE-Grimoire/log/handoffs/HANDOFF-S356-Pocket-Flasher.md`.
 
 > Update this block each session. Keep it under 75 words. This is the free context every agent gets.
 > Blockers live durably in `RaBbLE-Grimoire/log/BLOCKERS.md` — the `Blockers:` line above only points there.
