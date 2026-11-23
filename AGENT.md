@@ -14,9 +14,9 @@ Full entity spec: `RaBbLE-Grimoire/RaBbLE-Agent/RaBbLE-Identity.md` · Full orie
 ## Current State — 2026-11-23
 
 **Phase:** Epoch 0. Versions move at gates only (Genesis = Echo 1 = `0.1.0`); work on `new-horizons`, releases squash onto `main`. Pocket firmware is 0.1.4.
-**Recent:** S359: every native theme lives in `RaBbLE-Aether/themes` (`install.sh`); magenta-cyan keys; colour is data (`registry/palette`, `spells/palette.py`).
+**Recent:** S360: GRUB (the Deck), Plymouth, login and Quickshell lock drawn by NeBuLA; `boot-art.sh check|build|shots`. S359: native themes in `RaBbLE-Aether/themes`.
 **Blockers:** → `RaBbLE-Grimoire/log/BLOCKERS.md`.
-**Next:** Mark runs `apply-aether.sh`, logs out and in; boot pictures (HANDOFF-S358-OS-Aether B); renderer ruling; Aether/NeBuLA release. UI work: `RaBbLE-Design-System.md` first.
+**Next:** Mark runs `apply-aether.sh --boot`, reboots, tries the lock; renderer ruling; Aether/NeBuLA release. UI work: `RaBbLE-Design-System.md` first.
 
 > Update this block each session. Keep it under 75 words. This is the free context every agent gets.
 > Blockers live durably in `RaBbLE-Grimoire/log/BLOCKERS.md` — the `Blockers:` line above only points there.
