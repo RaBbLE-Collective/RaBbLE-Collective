@@ -16,7 +16,7 @@ Full entity spec: `RaBbLE-Grimoire/RaBbLE-Agent/RaBbLE-Identity.md` · Full orie
 **Phase:** Epoch 0. Versions move at gates only (Genesis = Echo 1 = `0.1.0`); work on `new-horizons`, releases squash onto `main`. Pocket firmware is 0.1.4.
 **Recent:** S358: design gallery at `/gallery/`; colour is data (`registry/palette`, `spells/palette.py`): magenta `#ff2d9b`, red `#d60000`.
 **Blockers:** → `RaBbLE-Grimoire/log/BLOCKERS.md`.
-**Next:** Mark rules the renderer; deploy OS themes; retire OS's duplicate GTK themes; rebuild OS pictures; fix `orbit.playwright`; serial touch (HANDOFF-S356). UI work: `RaBbLE-Design-System.md` first.
+**Next:** Mark rules the renderer; run `RaBbLE-OS/apply-aether.sh`; Qt off Catppuccin; rebuild OS pictures; fix `orbit.playwright`; serial touch (HANDOFF-S356). UI work: `RaBbLE-Design-System.md` first.
 
 > Update this block each session. Keep it under 75 words. This is the free context every agent gets.
 > Blockers live durably in `RaBbLE-Grimoire/log/BLOCKERS.md` — the `Blockers:` line above only points there.
