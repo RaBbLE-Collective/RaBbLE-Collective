@@ -11,12 +11,12 @@ Full entity spec: `RaBbLE-Grimoire/RaBbLE-Agent/RaBbLE-Identity.md` · Full orie
 
 ---
 
-## Current State — 2026-11-22
+## Current State — 2026-11-23
 
 **Phase:** Epoch 0. Versions move at gates only (Genesis = Echo 1 = `0.1.0`); work on `new-horizons`, releases squash onto `main`. Pocket firmware is 0.1.4.
-**Recent:** S356: Deck shell, six flasher screens, Orbit mirror (parity 4.3 to 4.5), Settings Orbit regrouped and flashed, NeBuLA and Aether identity audits and passes, Aether hard-edge default on dev.
+**Recent:** S357: rescued S356's unfinished serial-touch work (`>orbit=touch`, mock glass touch events), committed but firmware not built or flashed.
 **Blockers:** → `RaBbLE-Grimoire/log/BLOCKERS.md`.
-**Next:** Mark picks the glyph set and held Settings items: `RaBbLE-Grimoire/log/handoffs/HANDOFF-S356-Pocket-Flasher.md`.
+**Next:** Build and flash serial touch, run the Orbit playwright test; then Mark's glyph set and held Settings items (HANDOFF-S356).
 
 > Update this block each session. Keep it under 75 words. This is the free context every agent gets.
 > Blockers live durably in `RaBbLE-Grimoire/log/BLOCKERS.md` — the `Blockers:` line above only points there.
