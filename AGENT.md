@@ -33,10 +33,10 @@ Before you finish: `python3 spells/rules-check.py <repo>` runs every check that 
 | change how members fit together | `RaBbLE-Grimoire/registry/epochs/current.epoch.yml`, then ask |
 | look for anything else | `CONTEXT.md` (the map), then `grep -i <term> RaBbLE-Grimoire/INDEX.md` |
 
-## Current State — 2026-11-24
+## Current State — 2026-11-27
 
-**Phase:** Epoch 0, toward v0.1.1 public preview. Versions move at gates; work on `new-horizons`, releases squash onto `main`. Pocket 0.1.4.
-**Recent:** S364: rules are one synced block with checks; Firefox rebuilt on Aether; Pocket renderer commented. S363: Deck parity, portal plan.
+**Phase:** Epoch 0, toward v0.1.1. NeBuLA and Aether `v0.1.1-rc.1` on the CDN, pinned by World (dev), ScRiBbLE, Pocket companion. Work on `new-horizons`; releases squash onto `main`. Pocket 0.1.4.
+**Recent:** S367: dead sessions rescued, RC released, old plans archived. S366: LifeOS prior-art spec.
 **Blockers:** → `RaBbLE-Grimoire/log/BLOCKERS.md`.
 **Next:** `head -20 RaBbLE-Grimoire/log/SESSION-LOG.md`.
 
