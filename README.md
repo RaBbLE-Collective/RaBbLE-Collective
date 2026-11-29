@@ -41,6 +41,6 @@ Then read `AGENT.md`, and the `AGENT.md` of the member you work in.
 
 [Gist](https://github.com/RaBbLE-Collective/RaBbLE-Grimoire/blob/main/gist/RaBbLE-Gist-Overview.md) · [Roadmap](https://github.com/RaBbLE-Collective/RaBbLE-Grimoire/blob/main/RaBbLE-Agent/RaBbLE-Roadmap.md) · [Versioning and branches](https://github.com/RaBbLE-Collective/RaBbLE-Grimoire/blob/main/RaBbLE-Versioning.md) · [Commit style](https://github.com/RaBbLE-Collective/RaBbLE-Grimoire/blob/main/RaBbLE-Agent/RaBbLE-CommitStyle.md) · [Branches, architecture, CDN](https://github.com/RaBbLE-Collective/RaBbLE-Grimoire/blob/main/RaBbLE-Collective/RaBbLE-Collective-Reference.md)
 
-## Licence
+## License
 
 Source-available under the RaBbLE Sovereign Accord: free for personal use, commercial use by agreement. See [LICENSE](LICENSE).
