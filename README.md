@@ -40,9 +40,9 @@ Then read `AGENT.md`, and the `AGENT.md` of the member you work in.
 | [NeBuLA](https://github.com/RaBbLE-Collective/RaBbLE-NeBuLA) | The animation engine: the `<rabble-entity>` face |
 | [Aether](https://github.com/RaBbLE-Collective/RaBbLE-Aether) | The stylesheet: palette, fonts and components |
 | [OS](https://github.com/RaBbLE-Collective/RaBbLE-OS) | A Fedora 44 + Hyprland desktop setup, built with Ansible |
-| [Pocket](https://github.com/RaBbLE-Collective/RaBbLE-Pocket) | ESP32-S3 pendant firmware; voice goes to sCoRE |
+| [Pocket](https://github.com/RaBbLE-Collective/RaBbLE-Pocket) (private repo) | ESP32-S3 pendant firmware; voice goes to sCoRE |
 | [ScRiBbLE](https://github.com/RaBbLE-Collective/RaBbLE-ScRiBbLE) | Handwriting and notes web app |
-| [BaBbLE](https://github.com/RaBbLE-Collective/RaBbLE-BaBbLE) · [Xperimental](https://github.com/RaBbLE-Collective/RaBbLE-Xperimental) · [Chrysalis](https://github.com/RaBbLE-Collective/RaBbLE-Chrysalis) | Intake workspace, sandbox, archive of the earliest builds |
+| BaBbLE · Xperimental · Chrysalis | Intake workspace, sandbox, archive of the earliest builds (not published) |
 
 ## Docs
 
