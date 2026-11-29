@@ -33,10 +33,10 @@ Before you finish: `python3 spells/rules-check.py <repo>` runs every check that 
 | change how members fit together | `RaBbLE-Grimoire/registry/epochs/current.epoch.yml`, then ask |
 | look for anything else | `CONTEXT.md` (the map), then `grep -i <term> RaBbLE-Grimoire/INDEX.md` |
 
-## Current State — 2026-11-27
+## Current State — 2026-11-29
 
-**Phase:** Epoch 0, toward v0.1.1. NeBuLA and Aether `v0.1.1-rc.1` on the CDN, pinned by World (dev), ScRiBbLE, Pocket companion. Work on `new-horizons`; releases squash onto `main`. Pocket 0.1.4.
-**Recent:** S367: dead sessions rescued, RC released, old plans archived. S366: LifeOS prior-art spec.
+**Phase:** Epoch 0 · Genesis, the Collective `v0.1.x` line. Aether and NeBuLA have `v0.1.0` on `main` and `v0.1.1-rc.1` on the CDN; the other repos have not landed `v0.1.0` yet. Pocket 0.1.4.
+**Recent:** S370: versioning ruled, Genesis and Exodus become version lines (`RaBbLE-Grimoire/log/plans/Versioning-Episode-Lineage-Plan.md`). S371: app frame.
 **Blockers:** → `RaBbLE-Grimoire/log/BLOCKERS.md`.
 **Next:** `head -20 RaBbLE-Grimoire/log/SESSION-LOG.md`.
 
