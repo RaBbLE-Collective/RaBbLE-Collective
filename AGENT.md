@@ -35,10 +35,10 @@ Before you finish: `python3 spells/rules-check.py <repo>` runs every check that 
 
 ## Current State — 2026-11-29
 
-**Phase:** Epoch 0 · Genesis, the Collective `v0.1.x` line. Aether and NeBuLA have `v0.1.0` on `main` and `v0.1.1-rc.1` on the CDN; the other repos have not landed `v0.1.0` yet. Pocket 0.1.4.
-**Recent:** S370: versioning ruled, Genesis and Exodus become version lines (`RaBbLE-Grimoire/log/plans/Versioning-Episode-Lineage-Plan.md`). S371: app frame.
+**Phase:** Epoch 0 · Genesis, the Collective `v0.1.x` line. `genesis/0.1.x` is on origin in nine repos and carries the release candidates; World `main` is two commits tagged `v0.1.0`; the other mains are not yet squashed. Pocket 0.1.4.
+**Recent:** S372: branches cut, claim-at-start hook, READMEs cut to overview and doc map. S371: app frame. S370: versioning ruled (`RaBbLE-Grimoire/log/plans/Versioning-Episode-Lineage-Plan.md`).
 **Blockers:** → `RaBbLE-Grimoire/log/BLOCKERS.md`.
-**Next:** `head -20 RaBbLE-Grimoire/log/SESSION-LOG.md`.
+**Next:** `RaBbLE-Grimoire/log/handoffs/HANDOFF-S372-Versioning-W2-Release-Spell.md`.
 
 > Update this block each session, under 75 words. State only: a rule written here is gone next session. Rules go in `RaBbLE-Rules.md`.
 
