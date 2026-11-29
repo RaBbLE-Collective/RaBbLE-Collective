@@ -1,8 +1,15 @@
-# RaBbLE-Collective
+<h1 align="center">RaBbLE-Collective</h1>
 
-The root of the RaBbLE project: one folder that holds every part of it. **RaBbLE** is an AI companion being built to learn how you work and help with it. This repo is the front door: the setup script and the short orientation files for people and coding agents. Each member below is its own repo and does one job; the [Grimoire](https://github.com/RaBbLE-Collective/RaBbLE-Grimoire/blob/main/README.md) holds all the documentation.
+<p align="center">The folder that holds all of RaBbLE</p>
 
-Early: expect rough edges. Live at [joinrabble.world](https://joinrabble.world).
+<p align="center"><code>spark ~ collective >> one folder, every member, one door // %DOOR%</code></p>
+
+I am the front door.
+
+RaBbLE is an AI companion being built to learn how you work and help with it. I hold the setup script and the short orientation files for people and coding agents. Each member below is its own repo that does one job, cloned inside me, never bundled. The [Grimoire](https://github.com/RaBbLE-Collective/RaBbLE-Grimoire/blob/main/README.md) holds all the documentation.
+
+> [!NOTE]
+> Early: expect rough edges. Live at [joinrabble.world](https://joinrabble.world).
 
 ## Quickstart
 
