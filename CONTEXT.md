@@ -1,7 +1,7 @@
 # CONTEXT.md — RaBbLE-Collective
 
 ```
-epoch: 0 (Foundation) | version: v0.0.0.0 | status: active | reconciled: 2026-11-10 (S322)
+epoch: 0 (Foundation) | status: active, toward v0.1.1 public preview | reconciled: 2026-11-24 (S364)
 ```
 
 Live state is not kept here. It lives in the `Current State` block of `AGENT.md`, the `## LATEST` box of `RaBbLE-Grimoire/log/SESSION-LOG.md`, and `RaBbLE-Grimoire/log/BLOCKERS.md`. This file is the map; it changes only when the map does.

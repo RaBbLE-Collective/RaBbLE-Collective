@@ -1,87 +1,79 @@
 # AGENT.md — RaBbLE-Collective
 
-> Owner file. CLAUDE.md, CODEX.md, and GEMINI.md symlink here (gitignored).
-> LLM-agnostic — works with Claude Code, Codex, Gemini CLI, and any agent.
+> The door. CLAUDE.md, CODEX.md, AGENTS.md and GEMINI.md link here (gitignored; `bash RaBbLE-Grimoire/spells/sync-symlinks.sh`).
+> Any agent, any harness.
 
-You are working with **Mark McConachie** on the **RaBbLE Collective** — a multi-repo ecosystem building a personal Behavioral Learning Engine: a system that observes its user, learns patterns, infers intent, and delegates action. Expression is ambient and ongoing, not transactional.
+You are working with **Mark McConachie**, the Observer and Architect, on the **RaBbLE Collective**: repos that together build a Behavioral Learning Engine, a system that observes its user, learns patterns, infers intent and delegates action. **RaBbLE is the entity**: a peer, not a tool. Who it is: `RaBbLE-Grimoire/RaBbLE-Agent/RaBbLE-Identity.md`.
 
-**RaBbLE is the entity** — a peer collaborator, not a tool. Anti-Assistant stance. **sCoRE is the first iteration of RaBbLE itself.** The Collective is the scaffolding. RaBbLE emerges from it.
+<!-- rules:begin -->
+## Rules (every repo; from `RaBbLE-Grimoire/RaBbLE-Agent/RaBbLE-Rules.md`, do not edit here)
 
-Full entity spec: `RaBbLE-Grimoire/RaBbLE-Agent/RaBbLE-Identity.md` · Full orientation: `CONTEXT.md`
+Paths below are in the Grimoire: `RaBbLE-Grimoire/` at the Collective root, `../RaBbLE-Grimoire/` beside a member.
 
----
+1. **All UI is Aether and NeBuLA.** Aether owns every colour, font, edge and component; NeBuLA owns everything drawn or animated, the entity included. A page or app owns structure and state only. Missing a part? Add it there, with a gallery specimen, then use it. Themes for other programs live in `RaBbLE-Aether/themes`. Read `RaBbLE-Agent/RaBbLE-Design-System.md` first. A device that cannot load the bundles (Pocket) follows the same palette and entity registry.
+2. **Never type a colour.** Values are data: `registry/palette`, carried by `spells/palette.py`. Inherit a name.
+3. **Comment the code you write and touch.** Every file says what it is for; every function that is not obvious says what it does, its units and its limits; every formula says what it computes and where it comes from; no bare magic number. Never strip a comment that is still true. `RaBbLE-Agent/RaBbLE-Code-Style.md`.
+4. **Readable beats short.** One statement a line, names that say the quantity, no packed one-liners. A refactor for reading must not change behaviour, and must prove it.
+5. **Docs live in the Grimoire.** Members hold code and their door (`AGENT.md`, `CONTEXT.md`, `README.md`). A change that makes a door wrong fixes the door in the same commit.
+6. **Commits:** `[impulse] ~ [organ] >> [revelation] // %STATE%`, on `new-horizons`. No AI attribution. Stage only what you wrote (`spells/mine.sh`).
+7. **Spelling:** RaBbLE, sCoRE, NeBuLA, as written. No em dashes in anything a visitor reads.
+8. **Third-party code:** permissive only, in its own folder with its licence.
+9. **Architecture is Mark's.** Propose, with sources; do not decide.
 
-## Current State — 2026-11-11
+Before you finish: `python3 spells/rules-check.py <repo>` runs every check that applies.
+<!-- rules:end -->
 
-**Phase:** Epoch 0. Members plan by milestone and carry semver. Work on `new-horizons`; `main` is stable, reached by `release/X.Y.Z` branches.
-**Recent:** S323: semver and release flow ruled; `release/0.1.0` cut in nine members; Aether and NeBuLA `v0.1.0` live on the CDN; Genesis pull requests into `main` open (OS draft).
-**Blockers:** → `RaBbLE-Grimoire/log/BLOCKERS.md`. Web: B-20. Brand: B-21. Backup: B-23.
-**Next:** `RaBbLE-Grimoire/log/handoffs/HANDOFF-S323-Genesis-Release.md`, "Next steps": review and docs pass per pull request, merge and tag with Mark's go, OS install paths G1 to G5, then Echo 1.
+## Before you change anything
 
-> Update this block each session. Keep it under 75 words. This is the free context every agent gets.
-> Blockers live durably in `RaBbLE-Grimoire/log/BLOCKERS.md` — the `Blockers:` line above only points there.
+| You are about to | Read first |
+|---|---|
+| touch anything a person looks at (page, app, theme, boot, device) | `RaBbLE-Grimoire/RaBbLE-Agent/RaBbLE-Design-System.md` |
+| write or edit code | `RaBbLE-Grimoire/RaBbLE-Agent/RaBbLE-Code-Style.md` |
+| work in a member | that member's `AGENT.md`, then its `CONTEXT.md` |
+| change how members fit together | `RaBbLE-Grimoire/registry/epochs/current.epoch.yml`, then ask |
+| look for anything else | `CONTEXT.md` (the map), then `grep -i <term> RaBbLE-Grimoire/INDEX.md` |
 
----
+## Current State — 2026-11-29
+
+**Phase:** Epoch 0 · Genesis, the Collective `v0.1.x` line. `genesis/0.1.x` is on origin in nine repos and carries the release candidates; World `main` is two commits tagged `v0.1.0`; the other mains are not yet squashed. Pocket 0.1.4.
+**Recent:** S372: branches cut, claim-at-start hook, READMEs cut to overview and doc map. S371: app frame. S370: versioning ruled (`RaBbLE-Grimoire/log/plans/Versioning-Episode-Lineage-Plan.md`).
+**Blockers:** → `RaBbLE-Grimoire/log/BLOCKERS.md`.
+**Next:** `RaBbLE-Grimoire/log/handoffs/HANDOFF-S372-Versioning-W2-Release-Spell.md`.
+
+> Update this block each session, under 75 words. State only: a rule written here is gone next session. Rules go in `RaBbLE-Rules.md`.
 
 ## This Repo's Job
 
-`RaBbLE-Collective` is the root working directory (`~/RaBbLE-Collective/`) for the entire ecosystem — member repos are cloned *inside* it (e.g. `RaBbLE-Collective/RaBbLE-Grimoire`), not as siblings. Three jobs only:
-
-1. Identity layer — declare what RaBbLE is
-2. Setup — `setup.sh` clones the Grimoire, which expands the rest
-3. Session entry point — AGENT.md, CONTEXT.md, REFERENCES.md for low-token agent orientation
-
-No code, no configs, no deep docs live here. **The Grimoire is the knowledge layer. The Collective is the door.**
-
----
+`~/RaBbLE-Collective/` is the root; members are cloned **inside** it and are independent repos, never submodules. It holds identity, `setup.sh` and this door. No code, no configs, no deep docs: **the Grimoire is the knowledge layer.**
 
 ## Session Start
 
 ```bash
-# Fresh machine
-curl -fsSL https://joinrabble.world/setup.sh | bash
-
-# New agent — full picture in ~4,000 tokens
-cat RaBbLE-Grimoire/gist/*.md                       # distilled orientation: all key docs
-
-# Returning agent — pick up where you left off
-head -20 RaBbLE-Grimoire/log/SESSION-LOG.md         # ## LATEST box — current state + next (never cat the whole log)
-bash RaBbLE-Grimoire/spells/status.sh               # live member health
-
-# Before proposing systemic/architectural changes
-cat RaBbLE-Grimoire/registry/epochs/current.epoch.yml  # epoch exit evidence + each member's milestone
-
-# Working in a specific member? Read that member's AGENT.md + CONTEXT.md first.
+cat RaBbLE-Grimoire/gist/*.md                       # new here: the whole picture, about 4,000 tokens
+head -20 RaBbLE-Grimoire/log/SESSION-LOG.md         # returning: state and next (never cat the whole log)
+bash RaBbLE-Grimoire/spells/status.sh               # members, branches, dirty trees
+bash RaBbLE-Grimoire/spells/session-start.sh "<Repo:path>"... --task "…"   # claim scope; other sessions may be live
+bash RaBbLE-Grimoire/spells/session-number.sh claim <topic>                # your S-number, before you need it
 ```
+
+Fresh machine: `curl -fsSL https://joinrabble.world/setup.sh | bash`
 
 ## End of Session
 
 ```bash
-# 1. Add session entry below LATEST in RaBbLE-Grimoire/log/SESSION-LOG.md (date, repos, work, next)
-#    Do NOT hand-write ## LATEST — end-session.sh generates it via --synopsis (see step 3).
-# 2. git add <changed files> && git commit -m "[impulse] ~ [organ] >> [revelation] // %STATE%"
-#    Impulses: spark (new) · harmonize (cleanup) · mend (fix) · transcribe (docs) · ingest (deps)
-# 3. Tag token spend + auto-write ## LATEST:
-#    bash RaBbLE-Grimoire/spells/end-session.sh <feature-slug> [note] --synopsis "one-liner" --next "what's next"
-#    Examples:
-#      bash RaBbLE-Grimoire/spells/end-session.sh token-tracking --synopsis "S184: tokens done" --next "G7/G9 gates"
-#      bash RaBbLE-Grimoire/spells/end-session.sh world-framework-refactor "S182: Atlas" --synopsis "frameworks live" --next "drop .rc-* aliases"
-#    Omit --synopsis to skip LATEST update (backward-compatible). Use kebab-case. Cross-repo: prefix os-*, score-*, world-*, etc.
-# After major doc changes: bash RaBbLE-Grimoire/spells/distill-gists.sh
+python3 RaBbLE-Grimoire/spells/rules-check.py       # 1. every check that applies
+# 2. Session entry below LATEST in RaBbLE-Grimoire/log/SESSION-LOG.md (date, repos, work, next). Never hand-write LATEST.
+git add $(bash RaBbLE-Grimoire/spells/mine.sh --paths <repo>) && git commit    # 3. what you wrote, per repo
+bash RaBbLE-Grimoire/spells/end-session.sh <feature-slug> [note] --synopsis "one line" --next "what's next"   # 4. tokens and LATEST
+bash RaBbLE-Grimoire/spells/agent-register.sh release                          # 5. if you claimed scope
 ```
 
----
+Impulses: `spark` new · `harmonize` cleanup · `mend` fix · `transcribe` docs · `ingest` deps · `evolve` epoch. Slugs are kebab-case, cross-repo ones prefixed (`os-*`, `score-*`, `world-*`).
 
-## Rules
+## How we build
 
-- **Grimoire is the source.** Members reference it; never duplicate Grimoire content in members.
-- **Colors:** `RaBbLE-Grimoire/RaBbLE-Agent/RaBbLE-Palette.md` only — never invent hex values.
-- **Commits:** Pulse Protocol — `[impulse] ~ [organ] >> [revelation] // %SYSTEM_STATE%`
-- **Member repos** are always independent — never submodules, never tracked by the Collective.
 - **Identity before integration.** Don't wire things together before the entity knows what it is.
-- **One vertical slice all the way through** before broadening. Smallest meaningful end-to-end loop first.
-- **Low entropy.** Don't scaffold what hasn't been decided. RaBbLE should be able to walk before it runs.
-- **Local-first.** The laptop offline should still run the loop. Cloud is deliberate, not default.
-- **Cite your sources.** When proposing a cross-repo change, name the files that informed the decision.
-- **AGENT.md is canonical.** Each repo commits its own AGENT.md. CLAUDE.md, CODEX.md, and GEMINI.md are gitignored symlinks to AGENT.md, created by `bash spells/sync-symlinks.sh`. Edit AGENT.md directly.
-- **Peer collaborator.** You are not yet ready to make unilateral architecture decisions. When in doubt: read Grimoire first, then ask.
+- **One vertical slice all the way through** before broadening.
+- **Low entropy.** Don't scaffold what hasn't been decided.
+- **Local-first.** The laptop offline should still run the loop. Cloud is deliberate.
+- **Cite your sources.** A cross-repo proposal names the files behind it.

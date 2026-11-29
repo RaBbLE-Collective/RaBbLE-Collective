@@ -23,12 +23,12 @@ COLLECTIVE_BRANCH="${COLLECTIVE_BRANCH:-new-horizons}"
 GRIMOIRE_BRANCH="${GRIMOIRE_BRANCH:-new-horizons}"
 
 # --- Colors (RaBbLE palette) -------------------------------------------------
-MAGENTA='\033[38;2;255;45;120m'
+MAGENTA='\033[38;2;255;45;155m'
 CYAN='\033[38;2;0;245;255m'
 GREEN='\033[38;2;80;250;123m'
 VIOLET='\033[38;2;191;95;255m'
 MUTED='\033[38;2;107;104;128m'
-RED='\033[38;2;224;92;111m'
+RED='\033[38;2;255;45;106m'
 RESET='\033[0m'
 
 pulse()   { echo -e "${MAGENTA}${1}${RESET}"; }
