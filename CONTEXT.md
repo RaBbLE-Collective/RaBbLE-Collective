@@ -51,7 +51,7 @@ Authoritative status: `RaBbLE-Grimoire/registry/manifests/`. All members are ind
 | The entity: body, moves, render rules | `log/plans/Unified-Entity/Unified-Entity-Canon.md`, then the spec beside it |
 | Palette (the only colour source) | `RaBbLE-Agent/RaBbLE-Palette.md` |
 | Agent rules, commits, branches | `RaBbLE-Agent/RaBbLE-Agent-Protocols.md` (grep it) · `RaBbLE-CommitStyle.md` |
-| Roadmap and member milestones | `RaBbLE-Agent/RaBbLE-Roadmap.md` · `registry/epochs/current.epoch.yml` |
+| Roadmap and member milestones | `RaBbLE-Agent/RaBbLE-Roadmap.md` · `registry/current.version.yml` |
 | Live plans and handoffs | `log/plans/CONTEXT.md` · `log/handoffs/CONTEXT.md` |
 | Blockers | `log/BLOCKERS.md` (generated; use `spells/blockers.sh`) |
 | Spells | `SPELLS.md` or each script's header; `bash spells/help.sh` |
