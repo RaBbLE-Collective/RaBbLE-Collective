@@ -48,7 +48,7 @@ Setup clones this repo, the Grimoire, and every member, checks out each member's
 
 | Member | What it is | Version |
 |---|---|---|
-| [Grimoire](https://github.com/RaBbLE-Collective/RaBbLE-Grimoire) | All documentation, the member registry, and the helper scripts | `v0.1.0` |
+| [Grimoire](https://github.com/RaBbLE-Collective/RaBbLE-Grimoire) | All documentation, the member registry, and the helper scripts | `v0.1.1` |
 | [World](https://github.com/RaBbLE-Collective/RaBbLE-World) | The portal and homepage: face, chat, and member sign-in | `v0.1.1` |
 | [sCoRE](https://github.com/RaBbLE-Collective/RaBbLE-sCoRE) | The agent router, and `rabble`, the terminal coding agent | `v0.1.1` |
 | [NeBuLA](https://github.com/RaBbLE-Collective/RaBbLE-NeBuLA) | The animation engine: the `<rabble-entity>` face | `v0.1.1` |
