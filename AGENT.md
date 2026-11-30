@@ -38,7 +38,7 @@ Before you finish: `python3 spells/rules-check.py <repo>` runs every check that 
 **Phase:** Echo 0 · Episode 1 Genesis (`v0.1.x`), an invite-only gated preview; Exodus (`0.2.x`) is the first public beta. Version = Echo.Episode.Iteration (`RaBbLE-Grimoire/RaBbLE-Versioning.md`). Released: Aether, NeBuLA, World, sCoRE, Grimoire `v0.1.1`; the rest `v0.1.0`. Pocket 0.1.4 firmware.
 **Recent:** S377: code graph, `bash RaBbLE-Grimoire/spells/graph.sh query '<question>'`. S376: versioning docs, READMEs.
 **Blockers:** → `RaBbLE-Grimoire/log/BLOCKERS.md`.
-**Next:** Mark applies `layerctl apply graphify`, rules D-a/D-b (docs pass); member READMEs onto `main`; CDN `v0.1.1`, then World's pins; B-47.
+**Next:** Mark applies `layerctl apply graphify`; code docs pass (`HANDOFF-S377-Code-Docs-Pass.md`); member READMEs onto `main`; CDN `v0.1.1`, World's pins; B-47.
 
 > Update this block each session, under 75 words. State only: a rule written here is gone next session. Rules go in `RaBbLE-Rules.md`.
 
