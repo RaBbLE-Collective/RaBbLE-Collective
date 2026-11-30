@@ -35,26 +35,14 @@ RaBbLE is an AI companion being built to learn how you work and help with it. I 
 
 ## Quickstart
 
-### Human
-
-One command sets up the whole folder in `~/RaBbLE-Collective/`:
+One command sets up the whole folder in `~/RaBbLE-Collective/`, then one more reads the whole picture (about 4,000 tokens):
 
 ```bash
 curl -fsSL https://joinrabble.world/setup.sh | bash
+cat ~/RaBbLE-Collective/RaBbLE-Grimoire/gist/*.md
 ```
 
-It clones this repo, the Grimoire, and every member, checks out each member's working branch, and prints a status table.
-
-### Agent
-
-After setup, from the Collective root:
-
-```bash
-cat RaBbLE-Grimoire/gist/*.md                  # the whole picture, about 4,000 tokens
-head -20 RaBbLE-Grimoire/log/SESSION-LOG.md    # where the last session stopped
-```
-
-Then read `AGENT.md`, and the `AGENT.md` of the member you work in.
+Setup clones this repo, the Grimoire, and every member, checks out each member's working branch, and prints a status table. Then read `AGENT.md`, and the `AGENT.md` of the member you open. Explore from there.
 
 ## The members
 
