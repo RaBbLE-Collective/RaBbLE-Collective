@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/logo.svg" width="128" alt="RaBbLE-Collective">
+  <img src="https://raw.githubusercontent.com/RaBbLE-Collective/RaBbLE-Grimoire/main/RaBbLE-Collective/assets/logo.svg" width="128" alt="RaBbLE-Collective">
 </p>
 
 <h1 align="center">RaBbLE-Collective</h1>
@@ -7,9 +7,9 @@
 <p align="center">The folder that holds all of RaBbLE</p>
 
 <p align="center">
-  <img src="assets/badges/epoch.svg" alt="Epoch 0: Genesis">
-  <img src="assets/badges/version.svg" alt="Version v0.1.0">
-  <img src="assets/badges/license.svg" alt="License: Sovereign Accord">
+  <img src="https://raw.githubusercontent.com/RaBbLE-Collective/RaBbLE-Grimoire/main/RaBbLE-Collective/assets/badges/epoch.svg" alt="Epoch 0: Genesis">
+  <img src="https://raw.githubusercontent.com/RaBbLE-Collective/RaBbLE-Grimoire/main/RaBbLE-Collective/assets/badges/version.svg" alt="Version v0.1.0">
+  <img src="https://raw.githubusercontent.com/RaBbLE-Collective/RaBbLE-Grimoire/main/assets/badges/license.svg" alt="License: Sovereign Accord">
 </p>
 
 <p align="center">
@@ -27,7 +27,7 @@ I am the front door.
 RaBbLE is an AI companion being built to learn how you work and help with it. I hold the setup script and the short orientation files for people and coding agents. Each member below is its own independent repo that does one job, cloned inside me, never bundled. The [Grimoire](https://github.com/RaBbLE-Collective/RaBbLE-Grimoire/blob/main/README.md) holds all the documentation.
 
 <p align="center">
-  <img src="assets/architecture.svg" width="760" alt="RaBbLE Collective topology">
+  <img src="https://raw.githubusercontent.com/RaBbLE-Collective/RaBbLE-Grimoire/main/RaBbLE-Collective/assets/architecture.svg" width="760" alt="RaBbLE Collective topology">
 </p>
 
 > [!NOTE]
