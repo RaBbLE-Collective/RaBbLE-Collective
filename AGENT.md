@@ -35,10 +35,10 @@ Before you finish: `python3 spells/rules-check.py <repo>` runs every check that 
 
 ## Current State — 2026-11-29
 
-**Phase:** Epoch 0 · Genesis, the Collective `v0.1.x` line. Every repo is released on `main` and tagged (Aether, NeBuLA, World, sCoRE `v0.1.1`; the rest `v0.1.0`), records in `RaBbLE-Grimoire/registry/releases/`. Pocket 0.1.4 firmware.
-**Recent:** S375: README art lives in the Grimoire, loaded by URL. S374: restyled READMEs.
+**Phase:** Epoch 0 · Genesis, the Collective `v0.1.x` line. Every repo is released on `main` and tagged (Aether, NeBuLA, World, sCoRE, Grimoire `v0.1.1`; the rest `v0.1.0`), records in `RaBbLE-Grimoire/registry/releases/`. Pocket 0.1.4 firmware.
+**Recent:** S375: Grimoire sealed `v0.1.1`, README art lives there. S374: restyled READMEs.
 **Blockers:** → `RaBbLE-Grimoire/log/BLOCKERS.md`.
-**Next:** a README build spell for releases; CDN `v0.1.1`, then World's pins; B-47.
+**Next:** Grimoire docs rectify (maybe `v0.1.2`); a README build spell; CDN `v0.1.1`, then World's pins; B-47.
 
 > Update this block each session, under 75 words. State only: a rule written here is gone next session. Rules go in `RaBbLE-Rules.md`.
 
