@@ -14,7 +14,7 @@ Paths below are in the Grimoire: `RaBbLE-Grimoire/` at the Collective root, `../
 2. **Never type a colour.** Values are data: `registry/palette`, carried by `spells/palette.py`. Inherit a name.
 3. **Comment the code you write and touch.** Every file says what it is for; every function that is not obvious says what it does, its units and its limits; every formula says what it computes and where it comes from; no bare magic number. Never strip a comment that is still true. `RaBbLE-Agent/RaBbLE-Code-Style.md`.
 4. **Readable beats short.** One statement a line, names that say the quantity, no packed one-liners. A refactor for reading must not change behaviour, and must prove it.
-5. **Docs live in the Grimoire.** Members hold code and their door (`AGENT.md`, `CONTEXT.md`, `README.md`). A change that makes a door wrong fixes the door in the same commit.
+5. **Docs live in the Grimoire.** Members hold code and their door (`AGENT.md`, `CONTEXT.md`, `README.md`); a `README.md` is a copy of its Grimoire source, `RaBbLE-<Member>/README.md` (`spells/readmes.sh`). A change that makes a door wrong fixes the door in the same commit.
 6. **Commits:** `[impulse] ~ [organ] >> [revelation] // %STATE%`, on `new-horizons`. No AI attribution. Stage only what you wrote (`spells/mine.sh`).
 7. **Spelling:** RaBbLE, sCoRE, NeBuLA, as written. No em dashes in anything a visitor reads.
 8. **Third-party code:** permissive only, in its own folder with its licence.
@@ -30,15 +30,15 @@ Before you finish: `python3 spells/rules-check.py <repo>` runs every check that 
 | touch anything a person looks at (page, app, theme, boot, device) | `RaBbLE-Grimoire/RaBbLE-Agent/RaBbLE-Design-System.md` |
 | write or edit code | `RaBbLE-Grimoire/RaBbLE-Agent/RaBbLE-Code-Style.md` |
 | work in a member | that member's `AGENT.md`, then its `CONTEXT.md` |
-| change how members fit together | `RaBbLE-Grimoire/registry/epochs/current.epoch.yml`, then ask |
+| change how members fit together | `RaBbLE-Grimoire/registry/current.version.yml`, then ask |
 | look for anything else | `CONTEXT.md` (the map), then `grep -i <term> RaBbLE-Grimoire/INDEX.md` |
 
 ## Current State — 2026-11-29
 
-**Phase:** Epoch 0 · Genesis, the Collective `v0.1.x` line. Every repo is released on `main` and tagged (Aether, NeBuLA, World, sCoRE, Grimoire `v0.1.1`; the rest `v0.1.0`), records in `RaBbLE-Grimoire/registry/releases/`. Pocket 0.1.4 firmware.
-**Recent:** S375: Grimoire sealed `v0.1.1`, README art lives there. S374: restyled READMEs.
+**Phase:** Echo 0 · Episode 1 Genesis (`v0.1.x`), an invite-only gated preview; Exodus (`0.2.x`) is the first public beta. Version = Echo.Episode.Iteration (`RaBbLE-Grimoire/RaBbLE-Versioning.md`). Released: Aether, NeBuLA, World, sCoRE, Grimoire `v0.1.1`; the rest `v0.1.0`. Pocket 0.1.4 firmware.
+**Recent:** S376: versioning docs rectified, `registry/current.version.yml`, READMEs sourced in the Grimoire (`spells/readmes.sh`).
 **Blockers:** → `RaBbLE-Grimoire/log/BLOCKERS.md`.
-**Next:** Grimoire docs rectify (maybe `v0.1.2`); a README build spell; CDN `v0.1.1`, then World's pins; B-47.
+**Next:** seal Grimoire `v0.1.2`; member READMEs onto `main`; CDN `v0.1.1`, then World's pins; B-47.
 
 > Update this block each session, under 75 words. State only: a rule written here is gone next session. Rules go in `RaBbLE-Rules.md`.
 
