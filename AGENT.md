@@ -35,10 +35,10 @@ Before you finish: `python3 spells/rules-check.py <repo>` runs every check that 
 
 ## Current State — 2026-11-29
 
-**Phase:** Echo 0 · Episode 1 Genesis (`v0.1.x`), an invite-only gated preview; Exodus (`0.2.x`) is the first public beta. Version = Echo.Episode.Iteration (`RaBbLE-Grimoire/RaBbLE-Versioning.md`). Released: Aether, NeBuLA, World, sCoRE, Grimoire `v0.1.1`; the rest `v0.1.0`. Pocket 0.1.4 firmware.
+**Phase:** Echo 0 · Episode 1 Genesis (`v0.1.x`), an invite-only gated preview; Exodus (`0.2.x`) is the first public beta. Version = Echo.Episode.Iteration (`RaBbLE-Grimoire/RaBbLE-Versioning.md`). Released: Aether, NeBuLA, World, sCoRE `v0.1.1`; Grimoire `v0.1.2`; Collective `v0.1.1`; OS, Pocket, ScRiBbLE `v0.1.0`. Pocket firmware 0.1.4.
 **Recent:** S376: versioning docs rectified, `registry/current.version.yml`, READMEs sourced in the Grimoire (`spells/readmes.sh`).
 **Blockers:** → `RaBbLE-Grimoire/log/BLOCKERS.md`.
-**Next:** seal Grimoire `v0.1.2`; member READMEs onto `main`; CDN `v0.1.1`, then World's pins; B-47.
+**Next:** Collective release record for `v0.1.2`; member READMEs onto `main`; CDN `v0.1.1`, then World's pins; B-47.
 
 > Update this block each session, under 75 words. State only: a rule written here is gone next session. Rules go in `RaBbLE-Rules.md`.
 

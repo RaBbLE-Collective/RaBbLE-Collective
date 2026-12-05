@@ -1,7 +1,7 @@
 # CONTEXT.md — RaBbLE-Collective
 
 ```
-epoch: 0 (Foundation) | status: active, toward v0.1.1 public preview | reconciled: 2026-11-24 (S364)
+epoch: 0 (Foundation) | status: active, Genesis 0.1.x (invite-only preview) | reconciled: 2026-11-24 (S364)
 ```
 
 Live state is not kept here. It lives in the `Current State` block of `AGENT.md`, the `## LATEST` box of `RaBbLE-Grimoire/log/SESSION-LOG.md`, and `RaBbLE-Grimoire/log/BLOCKERS.md`. This file is the map; it changes only when the map does.
@@ -24,7 +24,7 @@ Stop as soon as you can act. Never `cat` `SESSION-LOG.md`, `INDEX.md` or `RaBbLE
 
 ## Members
 
-Authoritative status: `RaBbLE-Grimoire/registry/manifests/`. All members are independent git trees inside this directory (gitignored here). Dev branch is `new-horizons` everywhere except Chrysalis (`main`).
+Authoritative status: `RaBbLE-Grimoire/registry/manifests/`. All members are independent git trees inside this directory (gitignored here). Dev branch is `new-horizons` everywhere except the Reliquary (`main`).
 
 | Member | Role |
 |---|---|
@@ -38,7 +38,7 @@ Authoritative status: `RaBbLE-Grimoire/registry/manifests/`. All members are ind
 | `RaBbLE-ScRiBbLE/` | Neon note PWA, `scribble.joinrabble.world` |
 | `RaBbLE-BaBbLE/` | High-entropy intake: concept art, captures, prototypes (no remote yet, B-23) |
 | `RaBbLE-Xperimental/` | Sandbox for rablets and experiments |
-| `RaBbLE-Chrysalis/` | Genesis archive and reliquary, `chrysalis.joinrabble.world` |
+| `RaBbLE-Reliquary/` | The archive (was Chrysalis): genesis code and sealed branches, `chrysalis.joinrabble.world` until the subdomain moves |
 | EnGrAm, TaskViSoR | Named, not built (memory member; visual state observer) |
 
 ---

@@ -1,5 +1,5 @@
 # Member repos — independent git trees, not tracked by the Collective
-# RaBbLE-Xperimental (active sandbox rablets), RaBbLE-Chrysalis (genesis archive) and RaBbLE-Pocket
+# RaBbLE-Xperimental (active sandbox rablets), RaBbLE-Reliquary (the archive, formerly Chrysalis) and RaBbLE-Pocket
 # (device firmware) are version-tracked in their own git trees, so they are ignored here too
 # (the wildcard below only covers names starting A, B, G, N, O, W, S).
 RaBbLE-Grimoire/
@@ -11,6 +11,7 @@ RaBbLE-Aether/
 RaBbLE-ScRiBbLE/
 RaBbLE-BaBbLE/
 RaBbLE-Chrysalis/
+RaBbLE-Reliquary/
 RaBbLE-Pocket/
 RaBbLE-Xperimental/
 
